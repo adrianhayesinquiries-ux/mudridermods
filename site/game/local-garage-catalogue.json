@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "bike_kids",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": -1
+  },
+  {
+    "id": "bike_bmx",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 0
+  },
+  {
+    "id": "bike_trials",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 1
+  },
+  {
+    "id": "bike_dj",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 2
+  },
+  {
+    "id": "bike_hardtail",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 3
+  },
+  {
+    "id": "bike_trail",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 4
+  },
+  {
+    "id": "bike_fat",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 5
+  },
+  {
+    "id": "bike_enduro",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 6
+  },
+  {
+    "id": "bike_eurus",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 7
+  },
+  {
+    "id": "pack_frames",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 8
+  },
+  {
+    "id": "bike_dh",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 8
+  },
+  {
+    "id": "pack_kit",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 9
+  },
+  {
+    "id": "bike_atherton",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 9
+  },
+  {
+    "id": "bike_raaw",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 10
+  },
+  {
+    "id": "bike_yt",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 11
+  },
+  {
+    "id": "bike_yeti",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 12
+  },
+  {
+    "id": "bike_v10",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 13
+  },
+  {
+    "id": "bike_city",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 14
+  },
+  {
+    "id": "bike_stumpjumper",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 15
+  },
+  {
+    "id": "bike_klunker",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 16
+  },
+  {
+    "id": "bike_superv",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 17
+  },
+  {
+    "id": "bike_zaskar",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 18
+  },
+  {
+    "id": "bike_sego",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 19
+  },
+  {
+    "id": "gear_dxxx",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 100
+  },
+  {
+    "id": "gear_dxxx_ink",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 101
+  },
+  {
+    "id": "gear_dxxx_white",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 102
+  },
+  {
+    "id": "gear_dxxx_khaki",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 103
+  },
+  {
+    "id": "gear_dxxx_leopard",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 104
+  },
+  {
+    "id": "gear_team_helmet",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 105
+  },
+  {
+    "id": "gear_dxxx_leopard-pants",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 105
+  },
+  {
+    "id": "gear_dxxx_goggle-leopard",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 106
+  },
+  {
+    "id": "gear_jersey_mud",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 106
+  },
+  {
+    "id": "gear_dxxx_goggle-black",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 107
+  },
+  {
+    "id": "gear_jersey_ridge",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 107
+  },
+  {
+    "id": "gear_dxxx_goggle-white",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 108
+  },
+  {
+    "id": "gear_jersey_race",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 108
+  },
+  {
+    "id": "gear_jersey_boltx",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 109
+  },
+  {
+    "id": "gear_dxxx_goggle-clear",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 109
+  },
+  {
+    "id": "gear_jersey_raglan",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 110
+  },
+  {
+    "id": "gear_jersey_bloom",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 111
+  },
+  {
+    "id": "gear_jersey_volt",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 112
+  },
+  {
+    "id": "gear_helmet_pumpkin",
+    "cost": 0,
+    "is_active": false,
+    "requires_claim": false,
+    "sort": 112
+  },
+  {
+    "id": "gear_helmet_ridge",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 113
+  },
+  {
+    "id": "gear_helmet_boltx",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 114
+  },
+  {
+    "id": "gear_helmet_raglan",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 115
+  },
+  {
+    "id": "gear_helmet_bloom",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 116
+  },
+  {
+    "id": "gear_helmet_volt",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 117
+  },
+  {
+    "id": "gear_goggle_topo",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 118
+  },
+  {
+    "id": "gear_goggle_check",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 119
+  },
+  {
+    "id": "gear_goggle_mud",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 120
+  },
+  {
+    "id": "gear_goggle_ridge",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 121
+  },
+  {
+    "id": "gear_goggle_race",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 122
+  },
+  {
+    "id": "gear_goggle_boltx",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 123
+  },
+  {
+    "id": "gear_goggle_raglan",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 124
+  },
+  {
+    "id": "gear_goggle_bloom",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 125
+  },
+  {
+    "id": "gear_goggle_volt",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 126
+  },
+  {
+    "id": "gear_jersey_s_0",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 127
+  },
+  {
+    "id": "gear_jersey_l_0",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 128
+  },
+  {
+    "id": "gear_jersey_s_1",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 129
+  },
+  {
+    "id": "gear_jersey_l_1",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 130
+  },
+  {
+    "id": "gear_jersey_s_4",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 131
+  },
+  {
+    "id": "gear_jersey_l_4",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 132
+  },
+  {
+    "id": "gear_jersey_s_6",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 133
+  },
+  {
+    "id": "gear_jersey_l_6",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 134
+  },
+  {
+    "id": "gear_jersey_s_8",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 135
+  },
+  {
+    "id": "gear_jersey_l_8",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 136
+  },
+  {
+    "id": "gear_jersey_s_9",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 137
+  },
+  {
+    "id": "gear_jersey_l_9",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 138
+  },
+  {
+    "id": "gear_jersey_s_12",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 139
+  },
+  {
+    "id": "gear_jersey_l_12",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 140
+  },
+  {
+    "id": "gear_jersey_s_17",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 141
+  },
+  {
+    "id": "gear_jersey_l_17",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 142
+  },
+  {
+    "id": "gear_jersey_s_18",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 143
+  },
+  {
+    "id": "gear_jersey_l_18",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 144
+  },
+  {
+    "id": "gear_jersey_s_19",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 145
+  },
+  {
+    "id": "gear_jersey_l_19",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 146
+  },
+  {
+    "id": "gear_shorts_s_0",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 147
+  },
+  {
+    "id": "gear_shorts_l_0",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 148
+  },
+  {
+    "id": "gear_shorts_s_1",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 149
+  },
+  {
+    "id": "gear_shorts_l_1",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 150
+  },
+  {
+    "id": "gear_shorts_s_2",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 151
+  },
+  {
+    "id": "gear_shorts_l_2",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 152
+  },
+  {
+    "id": "gear_shorts_s_3",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 153
+  },
+  {
+    "id": "gear_shorts_l_3",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 154
+  },
+  {
+    "id": "gear_shorts_s_5",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 155
+  },
+  {
+    "id": "gear_shorts_l_5",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 156
+  },
+  {
+    "id": "gear_shorts_s_9",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 157
+  },
+  {
+    "id": "gear_shorts_l_9",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 158
+  },
+  {
+    "id": "gear_shorts_s_11",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 159
+  },
+  {
+    "id": "gear_shorts_l_11",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 160
+  },
+  {
+    "id": "gear_shorts_s_12",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 161
+  },
+  {
+    "id": "gear_shorts_l_12",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 162
+  },
+  {
+    "id": "gear_helmet_0",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 163
+  },
+  {
+    "id": "gear_helmet_1",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 164
+  },
+  {
+    "id": "gear_helmet_2",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 165
+  },
+  {
+    "id": "gear_helmet_3",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 166
+  },
+  {
+    "id": "gear_helmet_4",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 167
+  },
+  {
+    "id": "gear_helmet_5",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 168
+  },
+  {
+    "id": "gear_helmet_6",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 169
+  },
+  {
+    "id": "gear_helmet_7",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 170
+  },
+  {
+    "id": "gear_helmet_8",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 171
+  },
+  {
+    "id": "gear_helmet_9",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 172
+  },
+  {
+    "id": "gear_helmet_10",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 173
+  },
+  {
+    "id": "gear_helmet_11",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 174
+  },
+  {
+    "id": "gear_helmet_12",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 175
+  },
+  {
+    "id": "gear_helmet_13",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 176
+  },
+  {
+    "id": "gear_helmet_14",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 177
+  },
+  {
+    "id": "gear_helmet_15",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 178
+  },
+  {
+    "id": "gear_helmet_16",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 179
+  },
+  {
+    "id": "gear_goggle_0",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 180
+  },
+  {
+    "id": "gear_goggle_1",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 181
+  },
+  {
+    "id": "gear_goggle_2",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 182
+  },
+  {
+    "id": "gear_goggle_3",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 183
+  },
+  {
+    "id": "gear_goggle_4",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 184
+  },
+  {
+    "id": "gear_goggle_5",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 185
+  },
+  {
+    "id": "gear_goggle_6",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 186
+  },
+  {
+    "id": "gear_goggle_7",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 187
+  },
+  {
+    "id": "gear_goggle_8",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 188
+  },
+  {
+    "id": "gear_goggle_9",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 189
+  },
+  {
+    "id": "gear_goggle_10",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 190
+  },
+  {
+    "id": "gear_goggle_11",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 191
+  },
+  {
+    "id": "gear_goggle_12",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 192
+  },
+  {
+    "id": "gear_goggle_13",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 193
+  },
+  {
+    "id": "gear_goggle_14",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 194
+  },
+  {
+    "id": "gear_goggle_15",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 195
+  },
+  {
+    "id": "gear_goggle_16",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 196
+  },
+  {
+    "id": "gear_goggle_17",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 197
+  },
+  {
+    "id": "gear_shoes_0",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 198
+  },
+  {
+    "id": "gear_shoes_1",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 199
+  },
+  {
+    "id": "gear_shoes_2",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 200
+  },
+  {
+    "id": "gear_shoes_3",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 201
+  },
+  {
+    "id": "gear_shoes_4",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 202
+  },
+  {
+    "id": "gear_shoes_5",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 203
+  },
+  {
+    "id": "gear_shoes_6",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 204
+  },
+  {
+    "id": "gear_shoes_7",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 205
+  },
+  {
+    "id": "gear_shoes_8",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 206
+  },
+  {
+    "id": "gear_shoes_9",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 207
+  },
+  {
+    "id": "gear_shoes_10",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 208
+  },
+  {
+    "id": "gear_helmet_race",
+    "cost": 0,
+    "is_active": false,
+    "requires_claim": false,
+    "sort": 209
+  },
+  {
+    "id": "gear_shoes_11",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 209
+  },
+  {
+    "id": "gear_pack_0",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 210
+  },
+  {
+    "id": "gear_pack_1",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 211
+  },
+  {
+    "id": "gear_pack_3",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 212
+  },
+  {
+    "id": "gear_pack_4",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 213
+  },
+  {
+    "id": "gear_pack_6",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 214
+  },
+  {
+    "id": "gear_pack_7",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 215
+  },
+  {
+    "id": "plate_classic",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 300
+  },
+  {
+    "id": "plate_night",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 301
+  },
+  {
+    "id": "plate_bmx",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 302
+  },
+  {
+    "id": "plate_shield",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 303
+  },
+  {
+    "id": "plate_worldcup",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 304
+  },
+  {
+    "id": "plate_chainring",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 305
+  },
+  {
+    "id": "plate_peak",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 306
+  },
+  {
+    "id": "plate_chevron",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 307
+  },
+  {
+    "id": "plate_topo",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 308
+  },
+  {
+    "id": "plate_flame",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 309
+  },
+  {
+    "id": "plate_wings",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 310
+  },
+  {
+    "id": "plate_sunset",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 311
+  },
+  {
+    "id": "plate_probmx",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 312
+  },
+  {
+    "id": "plate_stealth",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 313
+  },
+  {
+    "id": "plate_timber",
+    "cost": 0,
+    "is_active": true,
+    "requires_claim": false,
+    "sort": 314
+  },
+  {
+    "id": "gear_pack_off",
+    "cost": 0,
+    "is_active": false,
+    "requires_claim": false,
+    "sort": 355
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "name": "MudRider World",
+  "short_name": "MudRider",
+  "description": "MudRider World: mountain bike downhill game",
+  "start_url": "/game/",
+  "scope": "/game/",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "/game/lovable-uploads/db436288-8f97-4132-8a92-bf8f0541a124.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/game/lovable-uploads/db436288-8f97-4132-8a92-bf8f0541a124.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/game/lovable-uploads/db436288-8f97-4132-8a92-bf8f0541a124.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
