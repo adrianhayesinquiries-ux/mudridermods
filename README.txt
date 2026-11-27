@@ -1,6 +1,6 @@
-MUDRIDER V40 — MULTIPLAYER BETA
+MUDRIDER V41 — MULTIPLAYER BETA
 ===============================
-This project contains the full V39 game plus a Multiplayer home-menu tab and a
+This project contains the full V40 game plus a Multiplayer home-menu tab and a
 Cloudflare Worker with a SQLite Durable Object WebSocket room relay.
 
 DEPLOY (Windows / macOS / Linux)
@@ -20,8 +20,8 @@ Keep the same Worker name to update the same website in future.
 
 PLAY
 - Home menu > MULTIPLAYER > choose a map > Join public room.
-- Or choose a map > Create room code > Copy code > Enter private room.
-- Friends open the SAME deployed site and enter the complete room code.
+- Or Create Private > choose a map using arrows > Create Private Room > Copy Code > Enter Room.
+- Friends open the SAME deployed site and enter the eight-digit room code (spaces optional); the map is selected automatically.
 - Each player presses the existing START button to begin riding.
 - The bottom-left room status shows the connected rider count and Leave button.
 - Public rooms are separated by map. Private rooms are separated by map and
@@ -38,4 +38,6 @@ TESTING
 - Live Cloudflare deployment, two-browser visual sync, latency and performance
   have NOT been tested. The free tier has usage limits; busy rooms may hit them.
 - Check /api/multiplayer/health on the deployed site; it should return JSON with
-  ok:true and version:1. /check.html checks the game asset checksums.
+  ok:true and version:2. /check.html checks the game asset checksums.
+
+GITHUB UPDATE: upload extracted files from the V41 update ZIP to the same repository, keeping paths. Existing V40 media files remain valid. Deploy to the same Worker name and retain migration v1.
