@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {makeRoomCode,parseRoomCode,roomFor,capture,nodes,displayRoomCode} from './site/game/multiplayer-v41.js';
+import {makeRoomCode,parseRoomCode,roomFor,capture,nodes,displayRoomCode} from './site/game/multiplayer-v45.js';
 import worker,{RideRoom,validPose,validRoom} from './server/worker.mjs';
 for(let i=0;i<100;i++){const code=makeRoomCode('ground');const parsed=parseRoomCode(code);assert.equal(parsed.map,'ground');assert.equal(roomFor('/game/ground','?mp='+parsed.code).room,parsed.code)}
 assert.deepEqual(roomFor('/game/skills/','?mp=public'),{map:'skills',room:'public'});assert.equal(roomFor('/game/','?mp=public'),null);assert.equal(parseRoomCode('WRONG-1234567890'),null);
@@ -12,4 +12,16 @@ let routed;const env={ROOMS:{idFromName:s=>s,get:key=>({fetch:()=>{routed=key;re
 
 const maps=['ground','hall','harbor','shore','city','skills','rampage','valparaiso','snow','natural','dream','aline'];
 for(const [i,map] of maps.entries()){for(let j=0;j<30;j++){const code=makeRoomCode(map);assert.match(code,/^[0-9]{8}$/);assert.equal(code.slice(0,2),String(i+1).padStart(2,'0'));assert.deepEqual(parseRoomCode(displayRoomCode(code)),{map,code});assert.deepEqual(roomFor('/game/'+map,'?mp='+code),{map,room:code});assert.equal(roomFor('/game/'+maps[(i+1)%maps.length],'?mp='+code),null);assert(validRoom(map,code));assert(!validRoom(maps[(i+1)%maps.length],code));await worker.fetch(new Request('https://game.example/api/multiplayer/socket?map='+map+'&room='+code,{headers:{Upgrade:'websocket',Origin:'https://game.example'}}),env);assert.equal(routed,map+':'+code)}}
-assert.equal(parseRoomCode('99123456'),null);assert.equal(parseRoomCode('00000000'),null);assert.deepEqual(parseRoomCode('HALL-ABCDEFGHJK'),{map:'hall',code:'ABCDEFGHJK'});assert.deepEqual(await (await worker.fetch(new Request('https://game.example/api/multiplayer/health'),env)).json(),{ok:true,version:2});console.log('All 12 maps: numeric code, format, auto-map and route isolation tests passed.');
+assert.equal(parseRoomCode('99123456'),null);assert.equal(parseRoomCode('00000000'),null);assert.deepEqual(parseRoomCode('HALL-ABCDEFGHJK'),{map:'hall',code:'ABCDEFGHJK'});assert.deepEqual(await (await worker.fetch(new Request('https://game.example/api/multiplayer/health'),env)).json(),{ok:true,version:4});console.log('All 12 maps: numeric code, format, auto-map and route isolation tests passed.');
+
+// V42: jitter buffering, discontinuities, capped history, room quick chat.
+const {addSnapshot,sampleSnapshots,CHAT_MESSAGES,SEND_MS}=await import('./site/game/multiplayer-v45.js');
+const {CHAT_MESSAGES:serverChat}=await import('./server/worker.mjs');assert.deepEqual(CHAT_MESSAGES,serverChat);assert.equal(SEND_MS,50);
+const at=x=>{const p=structuredClone(pose);p[0][0]=x;return p};const peer={};
+addSnapshot(peer,at(0),0);addSnapshot(peer,at(5),50);addSnapshot(peer,at(10),100);addSnapshot(peer,at(15),150);
+let frame=sampleSnapshots(peer,185,1/60);assert.equal(frame.a[0][0]+(frame.b[0][0]-frame.a[0][0])*frame.alpha,7.5);
+let prev=7.5;for(let now=201;now<300;now+=16){frame=sampleSnapshots(peer,now,.016);const value=frame.a[0][0]+(frame.b[0][0]-frame.a[0][0])*frame.alpha;assert(value>=prev&&value<=15);prev=value;}
+addSnapshot(peer,at(100),300);assert.equal(peer.snapshots.length,1);assert.equal(sampleSnapshots(peer,301,.016).a[0][0],100);
+for(let i=1;i<60;i++)addSnapshot(peer,at(100+i/10),300+i*50);assert.equal(peer.snapshots.length,24);assert(peer.snapshots.every((s,i)=>!i||s.time>peer.snapshots[i-1].time));
+const {cleanChat}=await import('./server/worker.mjs');assert.equal(cleanChat('Nice run!'),'Nice run!');assert.equal(cleanChat('visit https://example.com'),null);assert.equal(cleanChat('email me at a@example.com'),null);assert.equal(cleanChat('x'.repeat(141)),null);assert.equal(cleanChat('  '),null);
+const d=fake('d'),e=fake('e');d.data.rider=1;e.data.rider=2;const chatRoom=new RideRoom({getWebSockets:()=>[d,e]});chatRoom.webSocketMessage(d,JSON.stringify({type:'chat',message:'Nice run!',id:'forged',rider:8}));assert.deepEqual(e.messages[0],{type:'chat',id:'d',rider:1,message:'Nice run!'});assert.deepEqual(d.messages[0],e.messages[0]);chatRoom.webSocketMessage(d,JSON.stringify({type:'chat',message:'Hi'}));assert.equal(e.messages.length,1);d.data.lastChat=Date.now()-1600;chatRoom.webSocketMessage(d,JSON.stringify({type:'chat',message:'https://example.com'}));assert.equal(e.messages.length,1);assert.equal(d.messages.at(-1).type,'chatError');chatRoom.webSocketMessage(d,message);assert.equal(e.messages[1].type,'pose');d.data.last=Date.now()-50;chatRoom.webSocketMessage(d,message);assert.equal(e.messages[2].type,'pose');console.log('Interpolation, buffer cap, typed room chat, filtering, sender identity, rate limits and pose throughput passed.');
